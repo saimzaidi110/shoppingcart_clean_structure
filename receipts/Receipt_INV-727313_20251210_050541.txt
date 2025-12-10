@@ -1,0 +1,20 @@
+╔═══════════════════════════════╗
+    ║   SUPER SHOP RECEIPT      ║
+    ╚═══════════════════════════════╝
+
+    Bill #: INV-727313
+    Customer: Walk-in Customer
+    Phone: N/A
+    Payment: Cash
+    📅 10-12-2025  ⏰ 05:04 AM
+
+    Soap         x 10  Rs 500
+
+    ──────────────────────────────
+    Subtotal:         Rs 500
+    GST (18%):        Rs 90.00
+    ══════════════════════════════
+
+    💰 TOTAL:      Rs 590.00
+
+    Thank you for shopping with us!
